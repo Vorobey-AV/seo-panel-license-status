@@ -1,1 +1,4 @@
-{"payload": "{\"type\":\"seo-status-v1\",\"licenses\":{\"82e7fc3f68a14df99cce59b36c040f02\":{\"expires\":\"2027-01-27\",\"revoked\":true},\"01454832cc49490a8176bb03830400e9\":{\"expires\":\"2026-12-27\",\"revoked\":false}},\"issuer_details_v1\":{}}", "signature": "+gMXOhzfz9TOHcV7wRZ+0RnFFixgsAs7ASgE8i6+P8m5JXILUcvAxnQTerz4+JmfPgiYW/kCIKbCPmOfxmZ8BQ=="}
+{
+  "payload": "{\"type\":\"seo-status-v1\",\"licenses\":{\"82e7fc3f68a14df99cce59b36c040f02\":{\"expires\":\"2026-12-13\",\"revoked\":true},\"01454832cc49490a8176bb03830400e9\":{\"expires\":\"2026-12-27\",\"revoked\":false}},\"issuer_details_v1\":{}}",
+  "signature": "cL5TgMzVYM\/OHI0+XH2MyGnnMqjKhLwUwn4okSRcMVyiR7bOapsEXDdMFQs24kTL5WzgZLZrpt8iMyejjkXODA=="
+}
